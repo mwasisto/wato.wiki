@@ -1,5 +1,6 @@
 
 # A. Welcome to the wato wiki!
+![petunjuk](https://user-images.githubusercontent.com/112913986/188548843-a239e9cf-9a80-4584-9b6f-a56655882a54.png)
 
 # B. Features
 ## B.1 Features 1
