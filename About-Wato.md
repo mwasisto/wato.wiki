@@ -1,5 +1,5 @@
 [About Otsuka](https://aio.co.id)
-[See Features 3](##B.3-Features-3)
+[See Features 3](#B3-Features-3)
 
 # A. Welcome to the wato wiki!
 ![petunjuk](https://user-images.githubusercontent.com/112913986/188548843-a239e9cf-9a80-4584-9b6f-a56655882a54.png)
