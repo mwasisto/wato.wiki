@@ -6,3 +6,10 @@
 ## B.2 Features 2
 ## B.3 Features 3
 ### B.3.1 Sub Item Features
+### B.3.2 Item List
+
+| Field Item | Item Description | Number of Sub Items |
+--- | --- | --- |
+| Country Area | Kode Country Area | 0 |
+| Phone Number | Nomor telepon target | 2 |
+| Target Name | Nama Target | 3 |
